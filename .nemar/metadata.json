@@ -1,0 +1,113 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bálint Csanády": {
+      "orcid": "0009-0000-6134-8041",
+      "affiliations": [
+        {
+          "name": "Eötvös Loránd University",
+          "identifier": "https://ror.org/01jsq2704",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Márta Volosin": {
+      "orcid": "0000-0001-5190-4294"
+    },
+    "Orsolya Papp Zipernovszky": {
+      "orcid": "0000-0003-3288-6005",
+      "affiliations": [
+        {
+          "name": "Eötvös Loránd University",
+          "identifier": "https://ror.org/01jsq2704",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "András Bálint Kovács": {
+      "orcid": "0000-0003-3004-2669",
+      "affiliations": [
+        {
+          "name": "Eötvös Loránd University",
+          "identifier": "https://ror.org/01jsq2704",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Péter Vedres": {
+      "orcid": "0009-0004-9403-7652",
+      "affiliations": [
+        {
+          "name": "HUN-REN Wigner Research Centre for Physics",
+          "identifier": "https://ror.org/035dsb084",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/3kd62t4dt3.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.17632/3kd62t4dt3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001301",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001301",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.86 GB (70 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Continuous 32-channel EEG recorded from 34 participants during naturalistic viewing of two short narrative films, The Art of Love and City Lights. Each film was shown in a coherent original version and an incoherent scene-scrambled version, in a counterbalanced crossover design. Frame-accurate annotations of cinematic cuts support analysis of transition-related potentials (TRPs) and narrative-context effects during continuous stimulation.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage plus additional electrodes. Each participant watched one coherent and one scene-scrambled film. Cinematic cuts were annotated frame-accurately.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "naturalistic film viewing"
+    },
+    {
+      "term": "transition-related potentials"
+    },
+    {
+      "term": "narrative comprehension"
+    },
+    {
+      "term": "cinematic cuts"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "d8d745f902206ba9262315e43954d54c00b8fa1e80204bb063955ec1fe2aead1"
+}
