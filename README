@@ -1,0 +1,42 @@
+# Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing. This deposit contains 34 participant(s); 68 EEG recording(s); task(s): artl, artnl, cityl, citynl. Source record: https://data.mendeley.com/datasets/3kd62t4dt3/1.
+This dataset contains continuous EEG recordings collected during naturalistic film viewing for a study of transition-related potentials (TRPs) and narrative comprehension. Thirty-four participants watched two short narrative films, The Art of Love and City Lights. Each film had a coherent original version and an incoherent scene-scrambled version. The experiment used a counterbalanced crossover design: each participant watched one coherent film and one incoherent film. EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage, with additional electrodes recorded during acquisition. The dataset includes continuous EEG recordings, condition labels, participant/session identifiers, and frame-accurate annotations of cinematic cuts. These cut annotations allow extraction of cut-locked EEG responses and comparison of TRPs across coherent and incoherent narrative contexts. The dataset supports analyses of naturalistic EEG, event-locked responses during continuous stimulation, narrative-context effects, and EEG-based detection of cinematic transitions. It was used to evaluate whether cut-locked TRPs exhibit ERP-like temporal structure, whether they are mod
+
+This BIDS dataset contains 68 recordings (68 BDF) from 34 subject labels, 11.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Bálint Csanády, Márta Volosin, Orsolya Papp Zipernovszky, András Bálint Kovács, Péter Vedres. "Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing". https://data.mendeley.com/datasets/3kd62t4dt3/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing, https://doi.org/10.17632/3kd62t4dt3.1 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.17632/3kd62t4dt3
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 34 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 8 .csv file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 34 participant(s); 68 EEG recording(s); task(s): artl, artnl, cityl, citynl; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
