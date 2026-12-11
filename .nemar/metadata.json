@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing",
-  "description": "Continuous 32-channel EEG recorded from 34 participants during naturalistic viewing of two short narrative films, The Art of Love and City Lights. Each film was shown in a coherent original version and a scene-scrambled incoherent version, with a counterbalanced crossover design. Frame-accurate annotations of cinematic cuts allow extraction of cut-locked transition-related potentials and comparison across coherent and incoherent narrative contexts.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage plus additional electrodes. Each participant watched one coherent film and one scene-scrambled film. Cinematic cuts were annotated frame-accurately.",
+  "description": "Continuous 32-channel EEG recordings from 34 participants who watched two short narrative films, The Art of Love and City Lights, each in a coherent original version and an incoherent scene-scrambled version. The dataset includes frame-accurate annotations of cinematic cuts, which allow extraction of cut-locked transition-related potentials (TRPs). It supports studies of naturalistic EEG, narrative comprehension, and event-locked responses during continuous stimulation.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage plus additional electrodes. In a counterbalanced crossover design, each participant watched one coherent film and one scene-scrambled film. Cinematic cuts were annotated frame-accurately.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,22 +53,6 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Motion Pictures",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Comprehension",
-      "subject_scheme": "MeSH"
-    },
-    {
       "term": "EEG"
     },
     {
@@ -79,6 +63,9 @@
     },
     {
       "term": "narrative comprehension"
+    },
+    {
+      "term": "scene scrambling"
     },
     {
       "term": "cinematic cuts"
@@ -122,5 +109,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bdeeb9f853693f410f08df457337aca6de9a1e7382018dc06f131b1a75960086"
+  "source_hash": "b32be9bf005d175fa1fd1499dfb0f1944a5aee909d9a893fbe3fba7d0f95ef0e"
 }
