@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing",
+  "description": "Continuous 32-channel EEG recorded from 34 participants during naturalistic viewing of two short narrative films, The Art of Love and City Lights. Each film was shown in a coherent original version and a scene-scrambled incoherent version, with a counterbalanced crossover design. Frame-accurate annotations of cinematic cuts allow extraction of cut-locked transition-related potentials and comparison across coherent and incoherent narrative contexts.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage plus additional electrodes. Each participant watched one coherent film and one scene-scrambled film. Cinematic cuts were annotated frame-accurately.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Bálint Csanády": {
       "orcid": "0009-0000-6134-8041",
@@ -46,6 +51,39 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Motion Pictures",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Comprehension",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "naturalistic film viewing"
+    },
+    {
+      "term": "transition-related potentials"
+    },
+    {
+      "term": "narrative comprehension"
+    },
+    {
+      "term": "cinematic cuts"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/3kd62t4dt3.1",
@@ -68,14 +106,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Continuous EEG Recordings During Coherent and Scene-Scrambled Film Viewing",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.86 GB (70 files)"
   ],
@@ -87,27 +122,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Continuous 32-channel EEG recorded from 34 participants during naturalistic viewing of two short narrative films, The Art of Love and City Lights. Each film was shown in a coherent original version and an incoherent scene-scrambled version, in a counterbalanced crossover design. Frame-accurate annotations of cinematic cuts support analysis of transition-related potentials (TRPs) and narrative-context effects during continuous stimulation.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using a 32-channel scalp montage plus additional electrodes. Each participant watched one coherent and one scene-scrambled film. Cinematic cuts were annotated frame-accurately.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "naturalistic film viewing"
-    },
-    {
-      "term": "transition-related potentials"
-    },
-    {
-      "term": "narrative comprehension"
-    },
-    {
-      "term": "cinematic cuts"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "d8d745f902206ba9262315e43954d54c00b8fa1e80204bb063955ec1fe2aead1"
+  "source_hash": "bdeeb9f853693f410f08df457337aca6de9a1e7382018dc06f131b1a75960086"
 }
