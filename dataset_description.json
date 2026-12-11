@@ -13,13 +13,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/3kd62t4dt3.1",
-      "URL": "https://data.mendeley.com/datasets/3kd62t4dt3/1"
+      "URL": "https://data.mendeley.com/datasets/3kd62t4dt3/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/3kd62t4dt3",
+    "https://arxiv.org/abs/2607.20720",
     "https://data.mendeley.com/datasets/3kd62t4dt3/1"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The study was approved by the United Review Committee for Research in Psychology (Hungary, EPKEB number 2021-123), and was conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent after receiving a full explanation of the experimental procedure."
+  ]
 }
